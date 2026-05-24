@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biomas - Minecraft</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/biomas.css">
+</head> 
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            
+                <a href="index.html">Inicio</a>
+                <a href="modos-detalle.html">Modos de Juego</a>
+                <a href="biomas-detalle.html" class="active">Biomas</a>
+                <a href="index.html#contacto">Contacto</a>
+            
+        </nav>
+    </header>
+
+    <main class="contenedor-principal">
+        <h1 class="titulo-neon">Explora los Biomas</h1>
+        
+        <div class="tabs-container">
+            <div class="tabs-header">
+                <button class="tab-btn active" data-target="bosque">Bosque</button>
+                <button class="tab-btn" data-target="desierto">Desierto</button>
+                <button class="tab-btn" data-target="montanas">Montañas</button>
+            </div>
+
+            <div class="tabs-content">
+                <article id="bosque" class="tab-panel active">
+                    <h2>Bioma de Bosque</h2>
+                    <p>El lugar perfecto para tu primera base.</p>
+                    <ul class="caracteristicas-lista">
+                        <li><strong>Recursos:</strong> Abundancia de madera de roble y abedul.</li>
+                        <li><strong>Fauna:</strong> Cerdos, vacas, ovejas y lobos salvajes.</li>
+                        <li><strong>Clima:</strong> Templado, con lluvias ocasionales.</li>
+                    </ul>
+                </article>
+
+                <article id="desierto" class="tab-panel">
+                    <h2>Bioma de Desierto</h2>
+                    <p>Un paisaje árido lleno de misterios.</p>
+                    <ul class="caracteristicas-lista">
+                        <li><strong>Peligros:</strong> Cuidado con los husks (zombis del desierto) que no se queman con el sol.</li>
+                        <li><strong>Estructuras:</strong> Templos del desierto con trampas explosivas y tesoros.</li>
+                        <li><strong>Recursos:</strong> Arena infinita para cristal y cactus para tintes/defensas.</li>
+                    </ul>
+                </article>
+
+                <article id="montanas" class="tab-panel">
+                    <h2>Bioma de Montañas</h2>
+                    <p>Alturas extremas y minerales valiosos.</p>
+                    <ul class="caracteristicas-lista">
+                        <li><strong>Minerales:</strong> Es el único bioma donde puedes encontrar esmeraldas expuestas.</li>
+                        <li><strong>Fauna:</strong> Llamas y cabras montesas que pueden empujarte al vacío.</li>
+                        <li><strong>Nieve:</strong> Las cimas suelen estar cubiertas de nieve en polvo (cuidado con hundirte).</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/biomas.js"></script>
+</body>
+</html>

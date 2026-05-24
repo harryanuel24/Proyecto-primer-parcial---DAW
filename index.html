@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft World</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Minecraft World</h1>
+        <p>Explora el universo de Minecraft</p>
+    </header>
+
+    <!-- MENÚ -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#modos">Modos de Juego</a></li>
+            <li><a href="#biomas">Biomas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio">
+            <article>
+                <h2>¿Qué es Minecraft?</h2>
+                <p>
+                    Minecraft es un videojuego de construcción y aventura
+                    donde los jugadores pueden explorar mundos infinitos,
+                    recolectar materiales, construir estructuras y sobrevivir
+                    a criaturas.
+                </p>
+            </article>
+        </section>
+
+        <!-- MODOS DE JUEGO -->
+        <section id="modos">
+            <h2>Modos de Juego</h2>
+
+            <a href="modos-detalle.html?modo=supervivencia" class="tarjeta-enlace">
+                <article>
+                    <img src="img/survival.jpg" alt="Modo supervivencia">
+                    <h3>Supervivencia</h3>
+                    
+                </article>
+            </a>
+
+            <a href="modos-detalle.html?modo=creativo" class="tarjeta-enlace">
+                <article>
+                    <img src="img/creative.jpg" alt="Modo creativo">
+                    <h3>Creativo</h3>
+                
+                </article>
+            </a>
+
+            <a href="modos-detalle.html?modo=aventura" class="tarjeta-enlace">
+                <article>
+                    <img src="img/adventure.jpg" alt="Modo aventura">
+                    <h3>Aventura</h3>
+                    
+                </article>
+            </a>
+        </section>
+
+        <!-- BIOMAS -->
+        <section id="biomas">
+    <h2>Biomas Populares</h2>
+
+    <a href="biomas.html?bioma=bosque" class="tarjeta-enlace">
+        <article>
+            <h3>Bosque</h3>
+            
+        </article>
+    </a>
+
+    <a href="biomas.html?bioma=desierto" class="tarjeta-enlace">
+        <article>
+            <h3>Desierto</h3>
+            
+        </article>
+    </a>
+
+    <a href="biomas.html?bioma=montanas" class="tarjeta-enlace">
+        <article>
+            <h3>Montañas</h3>
+            
+        </article>
+    </a>
+</section>
+        <!-- FORMULARIO -->
+        <section id="contacto">
+            <h2>Formulario de Contacto</h2>
+
+            <form>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" required>
+
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Minecraft World - Sitio Informativo</p>
+    </footer>
+
+</body>
+</html>

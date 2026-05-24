@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Modos de Juego - Minecraft</title>
+    <link rel="stylesheet" href="css/detalle.css">
+    
+    
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html">Inicio</a>
+            <a href="modos-detalle.html" class="active">Modos de Juego</a>
+            <a href="index.html#biomas">Biomas</a>
+            <a href="index.html#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main class="contenedor-principal">
+        <h1 class="titulo-neon">Explora los Modos de Juego</h1>
+        
+        <div class="tabs-container">
+            <div class="tabs-header">
+                <button class="tab-btn active" data-target="supervivencia">Supervivencia</button>
+                <button class="tab-btn" data-target="creativo">Creativo</button>
+                <button class="tab-btn" data-target="aventura">Aventura</button>
+            </div>
+
+            <div class="tabs-content">
+                <article id="supervivencia" class="tab-panel active">
+                    <h2>Modo Supervivencia</h2>
+                    <p>El modo clásico donde debes gestionar tu salud, hambre y recursos.</p>
+                    <ul class="caracteristicas-lista">
+                        <li><strong>Recolección:</strong> Debes minar y talar para obtener materiales.</li>
+                        <li><strong>Crafteo:</strong> Crea herramientas y armaduras para progresar.</li>
+                        <li><strong>Peligro:</strong> Los monstruos aparecen en la oscuridad. ¡Construye un refugio!</li>
+                    </ul>
+                </article>
+
+                <article id="creativo" class="tab-panel">
+                    <h2>Modo Creativo</h2>
+                    <p>Libertad absoluta para construir y destruir sin límites.</p>
+                    <ul class="caracteristicas-lista">
+                        <li><strong>Recursos Infinitos:</strong> Acceso a todos los bloques del juego.</li>
+                        <li><strong>Vuelo:</strong> Puedes volar libremente por el mapa.</li>
+                        <li><strong>Invulnerabilidad:</strong> No recibes daño de monstruos ni del entorno.</li>
+                    </ul>
+                </article>
+
+                <article id="aventura" class="tab-panel">
+                    <h2>Modo Aventura</h2>
+                    <p>Diseñado para jugar mapas personalizados creados por la comunidad.</p>
+                    <ul class="caracteristicas-lista">
+                        <li><strong>Restricciones:</strong> No puedes romper bloques a menos que tengas la herramienta específica.</li>
+                        <li><strong>Interacción:</strong> Fomenta la exploración y la resolución de puzzles.</li>
+                        <li><strong>Comercio:</strong> Interactúa con aldeanos de forma controlada por el creador del mapa.</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/detalle.js"></script>
+</body>
+</html>
